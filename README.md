@@ -1,6 +1,6 @@
 # Redline Rally
 
-A 3D arcade racing game that runs in the browser. Pick from five cars and seven tracks, race up to 11 rival drivers with their own driving styles, and spend the credits you win on upgrades in the garage.
+A 3D arcade racing game that runs in the browser. Pick from five cars and eight wild tracks full of hills, jumps and moving roads, race up to 11 rival drivers with their own driving styles, and spend the credits you win on upgrades in the garage.
 
 ## Play
 
@@ -18,7 +18,7 @@ To play offline instead, download `index.html` and open it in a browser. It need
 | S / ↓ | Brake and reverse |
 | A / D or ← / → | Steer |
 | Space | Handbrake (drift) |
-| Shift | Nitro |
+| Shift | Nitro (collect blue nitro cans to fill it) |
 | C | Change camera |
 | R | Put the car back on the track |
 | M | Sound on or off |
@@ -29,7 +29,9 @@ On phones and tablets, on-screen buttons appear during a race.
 ## Features
 
 - **Cars:** Comet GT, Viper R, Wisp, Brute 4x4 and Thunder 69, each handling differently, in eight paint colours.
-- **Tracks:** Sunset Coast, Red Canyon, Frostpeak Pass, Neon District, Jungle Ruins, Volcano Rim and Lunar Base.
+- **Tracks:** Sunset Coast, Red Canyon, Frostpeak Pass, Neon District, Jungle Ruins, Volcano Rim, Lunar Base (low gravity) and Cloud Coaster (high above the clouds).
+- **Wild roads:** hills you can catch air over, banked corners, kicker jumps, booster ramps that launch you over gaps, sections where the road heaves like a wave, sliding pistons and spinning bars.
+- **Pickups:** you start with an empty nitro tank, and nitro only comes from blue cans on the track. Boost pads give a free burst of speed, and gold coins pay credits.
 - **Rivals:** 11 named drivers, including a blocker, a hothead, a drifter, a nitro junkie and a late braker.
 - **Garage:** earn credits from races and time-trial laps, and spend them on engine, turbo, tyre and nitro upgrades and underglow.
 - **Modes:** races of 1 to 8 laps on three difficulty levels, or time trial with saved best laps.
