@@ -30,7 +30,9 @@ On phones and tablets, on-screen buttons appear during a race.
 
 - **Cars:** Comet GT, Viper R, Wisp, Brute 4x4 and Thunder 69, each handling differently, in eight paint colours.
 - **Tracks:** Sunset Coast, Red Canyon, Frostpeak Pass, Neon District, Jungle Ruins, Volcano Rim, Lunar Base (low gravity) and Cloud Coaster (high above the clouds).
-- **Wild roads:** hills you can catch air over, banked corners, kicker jumps, booster ramps that launch you over gaps, sections where the road heaves like a wave, sliding pistons and spinning bars.
+- **Wild roads:** big rolling hills, banked corners, kicker jumps, rows of humps that throw you into the air, booster ramps that launch you over chasms, sections where the road heaves like a wave, tunnels, sliding pistons and spinning bars.
+- **Big worlds:** each track sits in its own landscape: an island in the sea, terraced desert mesas, snowy peaks with a ski lift, a neon city with searchlights and a Ferris wheel, jungle hills with stone arches, a volcano with lava geysers, a cratered moon with a rocket and radar dishes, and floating islands with drifting balloons.
+- **Car physics:** cars follow the road smoothly over crests and dips, tilt with the slopes and banking, fly when the road drops away faster than gravity, and bounce on their springs when they land.
 - **Pickups:** you start with an empty nitro tank, and nitro only comes from blue cans on the track. Boost pads give a free burst of speed, and gold coins pay credits.
 - **Rivals:** 11 named drivers, including a blocker, a hothead, a drifter, a nitro junkie and a late braker.
 - **Garage:** earn credits from races and time-trial laps, and spend them on engine, turbo, tyre and nitro upgrades and underglow.
